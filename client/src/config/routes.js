@@ -1,0 +1,20 @@
+export const ROUTES = {
+  LOGIN: '/login',
+  REGISTER: '/register',
+  FORGOT_PASSWORD: '/forgot-password',
+  DASHBOARD: '/',
+  SOCIAL: '/social',
+  CHAT: '/chat',
+  AI_CENTER: '/ai',
+  MARKETPLACE: '/marketplace',
+  PRODUCT_DETAIL: '/marketplace/:id',
+  PROFILE: '/profile',
+  ADMIN: '/admin',
+  SETTINGS: '/settings',
+  TERMS: '/terms',
+  PRIVACY: '/privacy',
+  COOKIES: '/cookies',
+  LICENSE: '/license',
+  FAQ: '/faq',
+  CONTACT: '/contact'
+};
