@@ -14,11 +14,12 @@ export function getAdminOverview(req, res) {
     posts: demoStore.posts
   });
 }
-
 export function toggleBanUser(req, res) {
   const user = demoStore.users.find((u) => u.id === req.params.userId);
   if (!user) return sendError(res, 'Utente non trovato', 404);
-  if (user.role === 'admin') return sendError(res, 'Non puoi sospendere un admin', 400);
+  if (['owner', 'admin'].includes(user.role)) {
+    return sendError(res, 'Non puoi sospendere un owner o un admin', 400);
+  }
   user.isBanned = !user.isBanned;
   return sendSuccess(res, { userId: user.id, isBanned: user.isBanned });
 }
