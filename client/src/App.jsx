@@ -26,7 +26,7 @@ import SettingsPage from './pages/app/SettingsPage.jsx';
 
 import TermsPage from './pages/legal/TermsPage.jsx';
 import PrivacyPage from './pages/legal/PrivacyPage.jsx';
-import CookiesPage from './pages/legal/CookiesPage.jsx';
+import CookiesPage from './pages/legal/CookiePage.jsx';
 import LicensePage from './pages/legal/LicensePage.jsx';
 import FaqPage from './pages/legal/FaqPage.jsx';
 import ContactPage from './pages/legal/ContactPage.jsx';
