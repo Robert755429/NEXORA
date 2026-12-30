@@ -1,4 +1,5 @@
 export const ROLES = {
+  OWNER: 'owner',
   USER: 'user',
   MODERATOR: 'moderator',
   ADMIN: 'admin'
