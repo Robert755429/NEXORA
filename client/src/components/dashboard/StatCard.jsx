@@ -17,3 +17,4 @@ export default function StatCard({ label, value, change }) {
     </motion.div>
   );
 }
+
