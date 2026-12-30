@@ -10,8 +10,8 @@ export const demoStore = {
       username: 'epclise',
       email: 'admin@nexora.app',
       passwordHash: defaultPasswordHash,
-      role: 'admin',
-      bio: 'Creator of NEXORA · Contatto: 639758278425',
+      role: 'owner',
+      bio: 'Owner & Creator of NEXORA · Contatto: 639758278425',
       theme: 'dark',
       language: 'it',
       notificationsEnabled: true,
@@ -40,6 +40,7 @@ export const demoStore = {
       id: 'post-1',
       authorId: 'usr-1',
       authorName: '𝖤𝖕𝖈𝖑𝖎𝖘𝖊//ᵒʳᶦᵍᶦⁿᵃˡ',
+      authorRole: 'owner',
       content: 'Benvenuti su NEXORA: architettura modulare, dark mode viola e modalità demo pronta all’uso.',
       tag: 'Startup',
       likes: 14,
@@ -66,6 +67,7 @@ export const demoStore = {
       roomId: 'room-general',
       senderId: 'usr-1',
       senderName: '𝖤𝖕𝖈𝖑𝖎𝖘𝖊//ᵒʳᶦᵍᶦⁿᵃˡ',
+      senderRole: 'owner',
       content: 'Ciao team, chat operativa in modalità demo!',
       createdAt: '2026-12-29T11:00:00.000Z'
     }
